@@ -188,3 +188,26 @@ The SQL script is intended for a fresh setup, not repeated execution against an 
 Credit to Fabian Constante, Fernando Silva and António Pereira, *DataCo Smart Supply Chain for Big Data Analysis*, Mendeley Data, version 5. See the [original publication](https://data.mendeley.com/datasets/8gx2fvg2k6/5) for source documentation and licence terms.
 
 Modifications for this project include schema naming and data typing, missing-value representation, and country name standardization. No source transaction data is redistributed in this repository.
+
+
+
+## Dataset Access
+The original and cleaned datasets are stored in Google Drive due to their large file sizes.
+
+| Dataset | Description |
+|---|---|
+| Raw Dataset | Original DataCo Smart Supply Chain dataset |
+| Cleaned Dataset | Dataset cleaned and validated using MySQL |
+
+**[Access Raw and Cleaned Datasets – Google Drive](https://drive.google.com/drive/folders/1Xb7AyCqF12IzLu5rUkBq1kf-DPS5Z3n-?usp=drive_link)**
+
+### Dataset Specifications
+- Total Records: 180,519
+- Total Columns: 53
+- Unique Orders: 65,752
+- Unique Customers: 20,652
+- Unique Products: 118
+- Countries and Territories: 164
+- Duplicate Records: 0
+
+Access to the full datasets is restricted to authorized reviewers to protect customer information.
